@@ -11,15 +11,8 @@ escript para sacar lives de un Bin.
 # pkg install pv
 # pkg install python
 # pkg install python2
-# git clone https://github.com/07septiembre/Ccgen.git
+# git clone https://github.com/albertocrackkk/Sdominio
 # cd Ccgen
 # chmod 777 bineros.sh
 # bash bineros.sh
 
-Canal de youtube
-https://youtube.com/channel/UCgv0D7I9EWLKrx6ckA3pUoQ
-
-Canal de telegram
-https://t.me/joinchat/CPaglPGLEt00M2Ex
-
-# att:dexter1999
